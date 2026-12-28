@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FastBite – Food Delivered Fast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">🍔 FastBite</div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home"       class="nav-link active">Home</a></li>
+                <li><a href="#menu"       class="nav-link">Menu</a></li>
+                <li><a href="#deals"      class="nav-link">Deals</a></li>
+                <li><a href="#order"      class="nav-link">Order</a></li>
+                <li><a href="#contact"    class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cart">
+                <button class="cart-btn" id="cartBtn">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">⚡ 20-Min Delivery</span>
+                <h1 class="hero-title">Delicious Food<br><span>Delivered Fast</span></h1>
+                <p class="hero-subtitle">Burgers • Pizza • Fries • Drinks • Desserts</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollTo('order')">Order Now</button>
+                    <button class="btn btn-outline" onclick="scrollTo('menu')">Explore Menu</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700" alt="Delicious Burger">
+                    <div class="hero-floating hero-floating-1">🍟 French Fries</div>
+                    <div class="hero-floating hero-floating-2">⏱ 20 min</div>
+                    <div class="hero-floating hero-floating-3">⭐ 4.9</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Popular Categories</h2>
+            <div class="category-grid">
+                <button class="category-card active" data-filter="burger">🍔<span>Burgers</span></button>
+                <button class="category-card" data-filter="pizza">🍕<span>Pizza</span></button>
+                <button class="category-card" data-filter="chicken">🍗<span>Chicken</span></button>
+                <button class="category-card" data-filter="salad">🥗<span>Salads</span></button>
+                <button class="category-card" data-filter="drink">🥤<span>Drinks</span></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">Best Sellers</h2>
+            <div class="menu-grid" id="menuGrid">
+
+                <div class="menu-card" data-category="burger">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger Deluxe">
+                        <span class="card-badge">🔥 Popular</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Burger Deluxe</h3>
+                            <div class="rating">⭐ 4.8</div>
+                        </div>
+                        <p class="card-desc">Juicy beef patty, cheddar, lettuce, tomato, special sauce.</p>
+                        <div class="card-footer">
+                            <span class="price">$12.00</span>
+                            <button class="add-cart-btn" data-name="Burger Deluxe" data-price="12.00">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="pizza">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400" alt="Pepperoni Pizza">
+                        <span class="card-badge">⭐ Top Rated</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Pepperoni Pizza</h3>
+                            <div class="rating">⭐ 4.9</div>
+                        </div>
+                        <p class="card-desc">Crispy crust, rich tomato sauce, mozzarella, pepperoni.</p>
+                        <div class="card-footer">
+                            <span class="price">$15.00</span>
+                            <button class="add-cart-btn" data-name="Pepperoni Pizza" data-price="15.00">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="chicken">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=400" alt="Chicken Wings">
+                        <span class="card-badge">🌶 Spicy</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Chicken Wings</h3>
+                            <div class="rating">⭐ 4.7</div>
+                        </div>
+                        <p class="card-desc">Crispy wings tossed in smoky BBQ or hot sauce.</p>
+                        <div class="card-footer">
+                            <span class="price">$10.00</span>
+                            <button class="add-cart-btn" data-name="Chicken Wings" data-price="10.00">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="burger">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=400" alt="French Fries">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>French Fries</h3>
+                            <div class="rating">⭐ 4.6</div>
+                        </div>
+                        <p class="card-desc">Golden crispy fries seasoned with sea salt and herbs.</p>
+                        <div class="card-footer">
+                            <span class="price">$6.00</span>
+                            <button class="add-cart-btn" data-name="French Fries" data-price="6.00">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="salad">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400" alt="Caesar Salad">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Caesar Salad</h3>
+                            <div class="rating">⭐ 4.5</div>
+                        </div>
+                        <p class="card-desc">Romaine lettuce, croutons, parmesan, caesar dressing.</p>
+                        <div class="card-footer">
+                            <span class="price">$9.00</span>
+                            <button class="add-cart-btn" data-name="Caesar Salad" data-price="9.00">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="drink">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400" alt="Fresh Lemonade">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3>Fresh Lemonade</h3>
+                            <div class="rating">⭐ 4.8</div>
+                        </div>
+                        <p class="card-desc">Freshly squeezed lemonade with mint and ice.</p>
+                        <div class="card-footer">
+                            <span class="price">$5.00</span>
+                            <button class="add-cart-btn" data-name="Fresh Lemonade" data-price="5.00">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="deals" id="deals">
+        <div class="container">
+            <h2 class="section-title">Today's Deals</h2>
+            <div class="deals-grid">
+                <div class="deal-card deal-1">
+                    <div class="deal-text">
+                        <span class="deal-tag">50% OFF</span>
+                        <h3>Combo Meal</h3>
+                        <p>Burger + Fries + Drink</p>
+                        <button class="btn btn-primary">Grab Deal</button>
+                    </div>
+                    <div class="deal-img">🍔🍟🥤</div>
+                </div>
+                <div class="deal-card deal-2">
+                    <div class="deal-text">
+                        <span class="deal-tag">FREE DELIVERY</span>
+                        <h3>Pizza Night</h3>
+                        <p>Any 2 Pizzas + Free Soda</p>
+                        <button class="btn btn-dark">Order Now</button>
+                    </div>
+                    <div class="deal-img">🍕🍕🥤</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">🚀</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Hot food at your door in under 20 minutes, guaranteed.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🥬</div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We source locally and cook everything fresh to order.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">🔒</div>
+                    <h3>Secure Payments</h3>
+                    <p>Multiple payment options — all encrypted and safe.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">⭐</div>
+                    <h3>Top Rated</h3>
+                    <p>Over 10,000 five-star reviews from happy customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Delivered in under 20 minutes!"</p>
+                    <span>— Alex T.</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"The burgers are incredible."</p>
+                    <span>— Maria K.</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Always fresh and delicious."</p>
+                    <span>— James L.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-promo">
+        <div class="container">
+            <div class="app-content">
+                <div class="app-text">
+                    <h2>Download Our App</h2>
+                    <p>Order anytime, anywhere. Track your delivery in real time and get exclusive app-only deals.</p>
+                    <div class="app-buttons">
+                        <button class="app-btn">
+                            <span class="app-btn-icon">🍎</span>
+                            <div>
+                                <small>Download on the</small>
+                                <strong>App Store</strong>
+                            </div>
+                        </button>
+                        <button class="app-btn">
+                            <span class="app-btn-icon">▶</span>
+                            <div>
+                                <small>Get it on</small>
+                                <strong>Google Play</strong>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="app-image">📱</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter" id="order">
+        <div class="container">
+            <h2>Stay Updated</h2>
+            <p>Get the latest deals and promotions delivered to your inbox.</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Your cart is empty 🛒</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">Checkout</button>
+        </div>
+    </aside>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>🍔 FastBite</h3>
+                    <p>Bringing the best food to your door, fast and fresh.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <p>Mon – Sun</p>
+                    <p>9:00 AM – 11:00 PM</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>📞 (555) 987-6543</p>
+                    <p>📍 456 Food Street, City</p>
+                    <p>📧 hello@fastbite.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon">📸 Instagram</a>
+                        <a href="#" class="social-icon">👍 Facebook</a>
+                        <a href="#" class="social-icon">🐦 Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FastBite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

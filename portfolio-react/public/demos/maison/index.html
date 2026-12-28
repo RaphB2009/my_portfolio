@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison — Timeless Luxury Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="logo">MAISON</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#arrivals"    class="nav-link">New Arrivals</a></li>
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#story"       class="nav-link">About</a></li>
+                <li><a href="#journal"     class="nav-link">Journal</a></li>
+                <li><a href="#contact"     class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon-btn" aria-label="Search">&#9906;</button>
+                <button class="nav-icon-btn" aria-label="Cart" id="cartBtn">
+                    &#9825; <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800" alt="Fashion Editorial">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow reveal-up">New Season — Spring / Summer 2026</p>
+            <h1 class="hero-title reveal-up">Timeless Elegance,<br><em>Crafted for You</em></h1>
+            <p class="hero-desc reveal-up">Discover luxury fashion designed with premium fabrics,<br>exceptional craftsmanship, and modern style.</p>
+            <div class="hero-actions reveal-up">
+                <a href="#collections" class="btn btn-primary">Shop Collection</a>
+                <button class="btn btn-play" id="playBtn">
+                    <span class="play-icon">&#9654;</span> Watch Campaign
+                </button>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-track"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ===== VIDEO MODAL ===== -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-bg" id="videoModalBg"></div>
+        <div class="video-modal-box">
+            <button class="video-close" id="videoClose">&times;</button>
+            <div class="video-placeholder">
+                <div class="video-play-large">&#9654;</div>
+                <p>Campaign Video</p>
+                <small>Video would play here in a live deployment.</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FEATURED COLLECTIONS ===== -->
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Curated for You</span>
+                <h2 class="section-title">Featured Collection</h2>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-card reveal">
+                    <div class="collection-img">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800" alt="Spring Collection">
+                        <div class="collection-overlay">
+                            <a href="#" class="btn btn-light">Explore Spring</a>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Spring Collection</h3>
+                        <p>Fresh silhouettes, lightweight fabrics</p>
+                    </div>
+                </div>
+                <div class="collection-card reveal">
+                    <div class="collection-img">
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800" alt="Summer Collection">
+                        <div class="collection-overlay">
+                            <a href="#" class="btn btn-light">Explore Summer</a>
+                        </div>
+                    </div>
+                    <div class="collection-info">
+                        <h3>Summer Collection</h3>
+                        <p>Sun-kissed tones, effortless elegance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEW ARRIVALS / BEST SELLERS ===== -->
+    <section class="best-sellers" id="arrivals">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Hand-Picked</span>
+                <h2 class="section-title">Best Sellers</h2>
+            </div>
+            <div class="products-grid">
+
+                <div class="product-card reveal">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600" alt="Blazer">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                        <div class="product-overlay">
+                            <button class="add-to-cart-btn" data-name="Classic Blazer" data-price="420">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Blazer</h3>
+                        <p class="product-price">$420</p>
+                        <a href="#" class="shop-link">Shop →</a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?w=600" alt="Silk Dress">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                        <div class="product-overlay">
+                            <button class="add-to-cart-btn" data-name="Silk Dress" data-price="380">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Silk Dress</h3>
+                        <p class="product-price">$380</p>
+                        <a href="#" class="shop-link">Shop →</a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Leather Bag">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                        <div class="product-overlay">
+                            <button class="add-to-cart-btn" data-name="Leather Bag" data-price="650">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Leather Bag</h3>
+                        <p class="product-price">$650</p>
+                        <a href="#" class="shop-link">Shop →</a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Loafers">
+                        <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                        <div class="product-overlay">
+                            <button class="add-to-cart-btn" data-name="Leather Loafers" data-price="290">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Leather Loafers</h3>
+                        <p class="product-price">$290</p>
+                        <a href="#" class="shop-link">Shop →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BRAND STORY ===== -->
+    <section class="brand-story" id="story">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-text reveal">
+                    <span class="section-label">Our Philosophy</span>
+                    <h2 class="section-title">Luxury begins with<br><em>attention to detail.</em></h2>
+                    <p>Every garment is designed to celebrate confidence, craftsmanship, and timeless sophistication. We believe fashion is not just what you wear — it is how you carry yourself.</p>
+                    <p>Founded on the principles of quality and restraint, Maison creates pieces meant to last a lifetime, not a season.</p>
+                    <a href="#contact" class="btn btn-outline">Our Story</a>
+                </div>
+                <div class="story-image reveal">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800" alt="Brand Story">
+                    <div class="story-badge">
+                        <strong>Est.</strong>
+                        <span>1998</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LOOKBOOK ===== -->
+    <section class="lookbook" id="journal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Editorial</span>
+                <h2 class="section-title">Lookbook</h2>
+            </div>
+            <div class="lookbook-grid">
+                <div class="look-item look-tall reveal">
+                    <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=700" alt="Look 1">
+                    <div class="look-overlay"><span>SS26 — Look 01</span></div>
+                </div>
+                <div class="look-item reveal">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700" alt="Look 2">
+                    <div class="look-overlay"><span>SS26 — Look 02</span></div>
+                </div>
+                <div class="look-item reveal">
+                    <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=700" alt="Look 3">
+                    <div class="look-overlay"><span>SS26 — Look 03</span></div>
+                </div>
+                <div class="look-item look-wide reveal">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000" alt="Look 4">
+                    <div class="look-overlay"><span>SS26 — Look 04</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">From Our Clients</span>
+                <h2 class="section-title">Customer Reviews</h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"The quality exceeded every expectation. I've never owned anything so beautifully crafted."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">CH</div>
+                        <div><strong>Catherine H.</strong><small>Verified Buyer</small></div>
+                    </div>
+                </div>
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"My favorite luxury fashion brand. The attention to detail in every piece is extraordinary."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">SL</div>
+                        <div><strong>Sophie L.</strong><small>Verified Buyer</small></div>
+                    </div>
+                </div>
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Beautiful designs and premium materials. Each item feels like a work of art."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">AM</div>
+                        <div><strong>Alexandra M.</strong><small>Verified Buyer</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter" id="contact">
+        <div class="container">
+            <div class="newsletter-content reveal">
+                <span class="section-label">Stay Connected</span>
+                <h2>Join Our Exclusive Community</h2>
+                <p>Receive early access to new collections, private events, and styling notes.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p class="newsletter-note">No spam. Unsubscribe at any time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MINI CART ===== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>Your Selection</h3>
+            <button class="cart-drawer-close" id="cartDrawerClose">&times;</button>
+        </div>
+        <div class="cart-drawer-items" id="cartDrawerItems">
+            <p class="cart-empty">Your cart is empty.</p>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </aside>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">MAISON</div>
+                    <p>Timeless luxury, crafted with intention.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                        <li><a href="#">Store Locator</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow</h4>
+                    <div class="footer-social">
+                        <a href="#">Instagram</a>
+                        <a href="#">Pinterest</a>
+                        <a href="#">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Maison. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

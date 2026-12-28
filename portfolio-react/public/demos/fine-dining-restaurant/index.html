@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama Put's Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">Mama Put's Restaurant</div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Experience Fine Dining Like Never Before</h1>
+            <p class="hero-subtitle">Handcrafted dishes made with fresh, locally sourced ingredients and prepared by award-winning chefs.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('reservation')">Reserve a Table</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('menu')">View Menu</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200" alt="Fine Dining Experience">
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Premium Ingredients</h3>
+                    <p>Only the freshest seasonal ingredients.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🍳</div>
+                    <h3>Expert Chefs</h3>
+                    <p>Prepared by experienced culinary professionals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍷</div>
+                    <h3>Fine Wines</h3>
+                    <p>Curated wine selection from around the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Signature Dishes</h2>
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500" alt="Steak">
+                        <div class="dish-overlay">
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Premium Steak</h3>
+                        <p class="dish-price">$28</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500" alt="Pasta">
+                        <div class="dish-overlay">
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Artisan Pasta</h3>
+                        <p class="dish-price">$22</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500" alt="Salmon">
+                        <div class="dish-overlay">
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="dish-info">
+                        <h3>Grilled Salmon</h3>
+                        <p class="dish-price">$25</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About Us</h2>
+                <p>For over 20 years, we have combined culinary excellence with exceptional hospitality, creating unforgettable dining experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Guests Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The best restaurant in town!"</p>
+                    <span class="customer-name">- Sarah M.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Elegant atmosphere and amazing food."</p>
+                    <span class="customer-name">- John D.</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Perfect for date nights."</p>
+                    <span class="customer-name">- Emily R.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reservation-cta" id="reservation">
+        <div class="container">
+            <h2>Ready for an unforgettable evening?</h2>
+            <button class="btn btn-primary btn-large" id="reserveBtn">Reserve Now</button>
+        </div>
+    </section>
+
+    <div class="modal" id="reservationModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2>Make a Reservation</h2>
+            <form class="reservation-form" id="reservationForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="date" required>
+                <input type="time" required>
+                <select required>
+                    <option value="">Number of Guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5+ Guests</option>
+                </select>
+                <textarea placeholder="Special Requests (Optional)" rows="3"></textarea>
+                <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Mama Put's Restaurant</h3>
+                    <p>Creating unforgettable dining experiences since 2004.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>123 Mama Put's Street</p>
+                    <p>City, State 12345</p>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: info@restaurant.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Hours</h4>
+                    <p>Mon - Thu: 5:00 PM - 10:00 PM</p>
+                    <p>Fri - Sat: 5:00 PM - 11:00 PM</p>
+                    <p>Sunday: 4:00 PM - 9:00 PM</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mama Put's Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLTVRE — Wear The Culture</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">CLTVRE</div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#shop"      class="nav-link">Shop</a></li>
+                <li><a href="#drop"      class="nav-link">Drops</a></li>
+                <li><a href="#community" class="nav-link">Community</a></li>
+                <li><a href="#contact"   class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="nav-icon" aria-label="Search" id="searchBtn">&#9906;</button>
+                <button class="nav-icon cart-toggle" id="cartBtn">
+                    <span>&#9768;</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=1800" alt="Streetwear Hero">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tag">DROP 05 NOW LIVE ✦</div>
+            <h1 class="hero-title">WEAR THE<br><span class="neon">CULTURE.</span></h1>
+            <p class="hero-sub">Limited drops. Premium streetwear.<br>Built for everyday creators.</p>
+            <div class="hero-actions">
+                <a href="#shop"  class="btn btn-neon">Shop Now</a>
+                <a href="#drop"  class="btn btn-outline">Latest Drop</a>
+            </div>
+        </div>
+        <div class="hero-ticker">
+            <div class="ticker-track" id="tickerTrack">
+                <span>NEW DROP 05</span><span>✦</span>
+                <span>OVERSIZED HOODIE</span><span>✦</span>
+                <span>CARGO PANTS</span><span>✦</span>
+                <span>GRAPHIC TEE</span><span>✦</span>
+                <span>LIMITED STOCK</span><span>✦</span>
+                <span>NEW DROP 05</span><span>✦</span>
+                <span>OVERSIZED HOODIE</span><span>✦</span>
+                <span>CARGO PANTS</span><span>✦</span>
+                <span>GRAPHIC TEE</span><span>✦</span>
+                <span>LIMITED STOCK</span><span>✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEW DROP ===== -->
+    <section class="drop-section" id="drop">
+        <div class="container">
+            <div class="drop-grid">
+                <div class="drop-info reveal">
+                    <span class="drop-label">NOW AVAILABLE</span>
+                    <h2 class="drop-title">DROP 05</h2>
+                    <div class="drop-items">
+                        <div class="drop-item">
+                            <span class="drop-num">01</span>
+                            <span>Oversized Hoodie</span>
+                        </div>
+                        <div class="drop-item">
+                            <span class="drop-num">02</span>
+                            <span>Cargo Pants</span>
+                        </div>
+                        <div class="drop-item">
+                            <span class="drop-num">03</span>
+                            <span>Graphic Tee</span>
+                        </div>
+                        <div class="drop-item">
+                            <span class="drop-num">04</span>
+                            <span>Sneakers</span>
+                        </div>
+                    </div>
+                    <a href="#shop" class="btn btn-neon">Explore Drop →</a>
+                    <div class="drop-countdown">
+                        <p>Drop closes in:</p>
+                        <div class="countdown-boxes">
+                            <div class="cbox"><span id="cdHours">00</span><small>HRS</small></div>
+                            <div class="cbox"><span id="cdMins">00</span><small>MIN</small></div>
+                            <div class="cbox"><span id="cdSecs">00</span><small>SEC</small></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="drop-images reveal">
+                    <div class="drop-img-main">
+                        <img src="https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?w=700" alt="Drop 05 Hoodie">
+                    </div>
+                    <div class="drop-img-sm">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Drop 05 Sneakers">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRENDING PRODUCTS ===== -->
+    <section class="trending" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">TRENDING<span class="neon">.</span></h2>
+                <div class="filter-tabs">
+                    <button class="ftab active" data-filter="all">All</button>
+                    <button class="ftab" data-filter="tops">Tops</button>
+                    <button class="ftab" data-filter="bottoms">Bottoms</button>
+                    <button class="ftab" data-filter="footwear">Footwear</button>
+                    <button class="ftab" data-filter="accessories">Accessories</button>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+
+                <div class="product-card reveal" data-cat="tops">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=500" alt="Hoodie">
+                        <span class="product-badge">LIMITED</span>
+                        <div class="product-actions">
+                            <button class="quick-add" data-name="Oversized Hoodie" data-price="65">+ Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Oversized Hoodie</h3>
+                        <div class="product-footer">
+                            <span class="price">$65</span>
+                            <button class="wish-btn" aria-label="Wishlist">♡</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-cat="footwear">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Sneakers">
+                        <span class="product-badge hot">HOT</span>
+                        <div class="product-actions">
+                            <button class="quick-add" data-name="Street Sneakers" data-price="120">+ Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Street Sneakers</h3>
+                        <div class="product-footer">
+                            <span class="price">$120</span>
+                            <button class="wish-btn" aria-label="Wishlist">♡</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-cat="tops">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500" alt="Jacket">
+                        <div class="product-actions">
+                            <button class="quick-add" data-name="Urban Jacket" data-price="90">+ Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Urban Jacket</h3>
+                        <div class="product-footer">
+                            <span class="price">$90</span>
+                            <button class="wish-btn" aria-label="Wishlist">♡</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-cat="accessories">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500" alt="Cap">
+                        <div class="product-actions">
+                            <button class="quick-add" data-name="Snapback Cap" data-price="35">+ Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Snapback Cap</h3>
+                        <div class="product-footer">
+                            <span class="price">$35</span>
+                            <button class="wish-btn" aria-label="Wishlist">♡</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-cat="bottoms">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=500" alt="Cargo Pants">
+                        <span class="product-badge">NEW</span>
+                        <div class="product-actions">
+                            <button class="quick-add" data-name="Cargo Pants" data-price="85">+ Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cargo Pants</h3>
+                        <div class="product-footer">
+                            <span class="price">$85</span>
+                            <button class="wish-btn" aria-label="Wishlist">♡</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-cat="tops">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=500" alt="Graphic Tee">
+                        <div class="product-actions">
+                            <button class="quick-add" data-name="Graphic Tee" data-price="45">+ Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Graphic Tee</h3>
+                        <div class="product-footer">
+                            <span class="price">$45</span>
+                            <button class="wish-btn" aria-label="Wishlist">♡</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY US ===== -->
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">WHY OUR BRAND<span class="neon">?</span></h2>
+            <div class="why-grid">
+                <div class="why-card reveal">
+                    <span class="why-icon">🔥</span>
+                    <h3>Limited Edition Releases</h3>
+                    <p>Every drop is exclusive. Once it's gone, it's gone.</p>
+                </div>
+                <div class="why-card reveal">
+                    <span class="why-icon">🌿</span>
+                    <h3>Sustainable Materials</h3>
+                    <p>Eco-conscious fabrics sourced responsibly.</p>
+                </div>
+                <div class="why-card reveal">
+                    <span class="why-icon">🌍</span>
+                    <h3>Worldwide Shipping</h3>
+                    <p>We ship to 120+ countries. Culture has no borders.</p>
+                </div>
+                <div class="why-card reveal">
+                    <span class="why-icon">⭐</span>
+                    <h3>Premium Quality</h3>
+                    <p>Built to last. Heavyweight fabrics, reinforced stitching.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COMMUNITY GALLERY ===== -->
+    <section class="community" id="community">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">THE COMMUNITY<span class="neon">.</span></h2>
+                <p class="tag-line">Tag us using <span class="neon">#WearTheCulture</span></p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?w=500" alt="Community 1">
+                    <div class="gallery-hover"><span>#WearTheCulture</span></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=500" alt="Community 2">
+                    <div class="gallery-hover"><span>#WearTheCulture</span></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=500" alt="Community 3">
+                    <div class="gallery-hover"><span>#WearTheCulture</span></div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=500" alt="Community 4">
+                    <div class="gallery-hover"><span>#WearTheCulture</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LATEST NEWS ===== -->
+    <section class="news">
+        <div class="container">
+            <h2 class="section-title">LATEST NEWS<span class="neon">.</span></h2>
+            <div class="news-grid">
+                <div class="news-card reveal">
+                    <span class="news-cat">DROP</span>
+                    <h3>Upcoming Drop 06</h3>
+                    <p>Our next drop is shaping up to be the biggest yet. Sign up to get notified first.</p>
+                    <a href="#" class="news-link">Read More →</a>
+                </div>
+                <div class="news-card reveal">
+                    <span class="news-cat">COLLAB</span>
+                    <h3>Collaboration Announcement</h3>
+                    <p>We've partnered with a major streetwear artist for an exclusive capsule collection.</p>
+                    <a href="#" class="news-link">Read More →</a>
+                </div>
+                <div class="news-card reveal">
+                    <span class="news-cat">BEHIND THE SCENES</span>
+                    <h3>Behind The Scenes</h3>
+                    <p>Go inside our studio and see how Drop 05 was designed from sketch to finished product.</p>
+                    <a href="#" class="news-link">Read More →</a>
+                </div>
+                <div class="news-card reveal">
+                    <span class="news-cat">EVENT</span>
+                    <h3>Brand Event — NYC</h3>
+                    <p>Join us at our pop-up in NYC this month. Free merch, live music, and exclusive previews.</p>
+                    <a href="#" class="news-link">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APP CTA ===== -->
+    <section class="app-section">
+        <div class="container">
+            <div class="app-grid reveal">
+                <div class="app-text">
+                    <h2>DOWNLOAD<br>OUR APP<span class="neon">.</span></h2>
+                    <p>Track exclusive drops before everyone else. Get push notifications the second a new drop goes live.</p>
+                    <div class="app-btns">
+                        <button class="app-btn">
+                            <span>🍎</span>
+                            <div><small>Download on the</small><strong>App Store</strong></div>
+                        </button>
+                        <button class="app-btn">
+                            <span>▶</span>
+                            <div><small>Get it on</small><strong>Google Play</strong></div>
+                        </button>
+                    </div>
+                </div>
+                <div class="app-visual">📱</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CART DRAWER ===== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-head">
+            <h3>YOUR BAG</h3>
+            <button id="cartClose">&times;</button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <p class="cart-empty">Your bag is empty.</p>
+        </div>
+        <div class="cart-foot">
+            <div class="cart-total-row">
+                <span>TOTAL</span>
+                <span id="cartTotal">$0.00</span>
+            </div>
+            <button class="btn btn-neon btn-full" id="checkoutBtn">Checkout →</button>
+        </div>
+    </aside>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">CLTVRE</div>
+                    <p>Wear The Culture.<br>Built for everyday creators.</p>
+                    <div class="footer-hash">#WearTheCulture</div>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow</h4>
+                    <div class="footer-socials">
+                        <a href="#">Instagram</a>
+                        <a href="#">TikTok</a>
+                        <a href="#">Discord</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Stay In The Loop</h4>
+                    <form class="footer-form" id="footerForm">
+                        <input type="email" placeholder="your@email.com" required>
+                        <button type="submit" class="btn btn-neon">GO</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 CLTVRE. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

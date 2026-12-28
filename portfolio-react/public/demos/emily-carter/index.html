@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emily Carter – Creative Designer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== CURSOR ===== -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">EC.</div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home"      class="nav-link active">Home</a></li>
+                <li><a href="#work"      class="nav-link">Work</a></li>
+                <li><a href="#services"  class="nav-link">Services</a></li>
+                <li><a href="#about"     class="nav-link">About</a></li>
+                <li><a href="#contact"   class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-nav">Start a Project</a>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-tag reveal-up">Available for freelance ✦</div>
+            <p class="hero-hello reveal-up">Hello, I'm</p>
+            <h1 class="hero-name reveal-up">Emily Carter</h1>
+            <p class="hero-roles reveal-up">
+                <span class="role-chip">Creative Designer</span>
+                <span class="role-sep">•</span>
+                <span class="role-chip">Illustrator</span>
+                <span class="role-sep">•</span>
+                <span class="role-chip">Brand Artist</span>
+            </p>
+            <p class="hero-desc reveal-up">Creating memorable digital experiences through<br>bold design and creative storytelling.</p>
+            <div class="hero-actions reveal-up">
+                <a href="#work" class="btn btn-primary">View Portfolio</a>
+                <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ===== FEATURED WORK ===== -->
+    <section class="work" id="work">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Portfolio</span>
+                <h2 class="section-title">Featured Work</h2>
+            </div>
+
+            <!-- Bento-style gallery -->
+            <div class="gallery-grid" id="galleryGrid">
+
+                <div class="gallery-item gallery-large reveal" data-index="0">
+                    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=900" alt="Project One">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Brand Identity</span>
+                        <h3>Luminary Brand System</h3>
+                        <button class="gallery-btn" data-index="0">View Project →</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-index="1">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Project Two">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">UI/UX</span>
+                        <h3>Flow App Design</h3>
+                        <button class="gallery-btn" data-index="1">View Project →</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-index="2">
+                    <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=600" alt="Project Three">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Illustration</span>
+                        <h3>Dreamscape Series</h3>
+                        <button class="gallery-btn" data-index="2">View Project →</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item gallery-wide reveal" data-index="3">
+                    <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=900" alt="Project Four">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Motion Graphics</span>
+                        <h3>Pulse Motion Campaign</h3>
+                        <button class="gallery-btn" data-index="3">View Project →</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item reveal" data-index="4">
+                    <img src="https://images.unsplash.com/photo-1634926878768-2a5b3c42f139?w=600" alt="Project Five">
+                    <div class="gallery-overlay">
+                        <span class="gallery-cat">Photography</span>
+                        <h3>Urban Lens Collection</h3>
+                        <button class="gallery-btn" data-index="4">View Project →</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECT MODAL ===== -->
+    <div class="modal" id="projectModal">
+        <div class="modal-bg" id="modalBg"></div>
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <img class="modal-img" id="modalImg" src="" alt="">
+            <div class="modal-info">
+                <span class="modal-cat" id="modalCat"></span>
+                <h3 id="modalTitle"></h3>
+                <p id="modalDesc"></p>
+                <div class="modal-meta" id="modalMeta"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What I Do</span>
+                <h2 class="section-title">Services</h2>
+            </div>
+            <div class="services-list">
+                <div class="service-row reveal" data-num="01">
+                    <div class="service-icon">✦</div>
+                    <div class="service-body">
+                        <h3>Brand Identity</h3>
+                        <p>Logos, color systems, typography, and brand guidelines that make you unforgettable.</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-row reveal" data-num="02">
+                    <div class="service-icon">◈</div>
+                    <div class="service-body">
+                        <h3>UI/UX Design</h3>
+                        <p>User interfaces and experiences built around clarity, flow, and delight.</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-row reveal" data-num="03">
+                    <div class="service-icon">◉</div>
+                    <div class="service-body">
+                        <h3>Illustration</h3>
+                        <p>Custom digital illustrations — editorial, conceptual, and character-based.</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-row reveal" data-num="04">
+                    <div class="service-icon">▷</div>
+                    <div class="service-body">
+                        <h3>Motion Graphics</h3>
+                        <p>Animated logos, explainers, and social content that brings brands to life.</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+                <div class="service-row reveal" data-num="05">
+                    <div class="service-icon">⬡</div>
+                    <div class="service-body">
+                        <h3>Photography</h3>
+                        <p>Art direction and photography for brands, products, and editorial campaigns.</p>
+                    </div>
+                    <span class="service-arrow">→</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left reveal">
+                    <div class="section-header left">
+                        <span class="section-label">About Me</span>
+                        <h2 class="section-title">Every project starts with<br><span class="grad-text">understanding people.</span></h2>
+                    </div>
+                    <p>I combine creativity, strategy, and technology to create visual experiences that connect brands with audiences. With 8 years of experience working with global brands and independent creatives, I bring ideas to life with intention.</p>
+                    <p>My work lives at the intersection of art and function — beautiful things that actually work.</p>
+                    <a href="#contact" class="btn btn-primary" style="margin-top:1.5rem;">Work With Me</a>
+                </div>
+                <div class="about-right reveal">
+                    <div class="awards-box">
+                        <h4>Awards & Recognition</h4>
+                        <div class="award-item">
+                            <span class="award-year">2025</span>
+                            <div>
+                                <strong>Creative Excellence Award</strong>
+                                <p>International Design Foundation</p>
+                            </div>
+                            <span class="award-icon">🏆</span>
+                        </div>
+                        <div class="award-item">
+                            <span class="award-year">2024</span>
+                            <div>
+                                <strong>Top Freelance Designer</strong>
+                                <p>Design Community Awards</p>
+                            </div>
+                            <span class="award-icon">🥇</span>
+                        </div>
+                        <div class="award-item">
+                            <span class="award-year">2023</span>
+                            <div>
+                                <strong>Best Portfolio Showcase</strong>
+                                <p>Behance Portfolio Review</p>
+                            </div>
+                            <span class="award-icon">✨</span>
+                        </div>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-box"><strong>8+</strong><span>Years</span></div>
+                        <div class="stat-box"><strong>120+</strong><span>Projects</span></div>
+                        <div class="stat-box"><strong>50+</strong><span>Clients</span></div>
+                        <div class="stat-box"><strong>15+</strong><span>Awards</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CLIENTS ===== -->
+    <section class="clients">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Trusted By</span>
+                <h2 class="section-title">Clients</h2>
+            </div>
+            <div class="clients-track-wrapper">
+                <div class="clients-track" id="clientsTrack">
+                    <span class="client-logo">Google</span>
+                    <span class="client-logo">Adobe</span>
+                    <span class="client-logo">Spotify</span>
+                    <span class="client-logo">Nike</span>
+                    <span class="client-logo">Microsoft</span>
+                    <span class="client-logo">Figma</span>
+                    <span class="client-logo">Airbnb</span>
+                    <span class="client-logo">Notion</span>
+                    <!-- duplicate for infinite scroll -->
+                    <span class="client-logo">Google</span>
+                    <span class="client-logo">Adobe</span>
+                    <span class="client-logo">Spotify</span>
+                    <span class="client-logo">Nike</span>
+                    <span class="client-logo">Microsoft</span>
+                    <span class="client-logo">Figma</span>
+                    <span class="client-logo">Airbnb</span>
+                    <span class="client-logo">Notion</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SOCIAL ===== -->
+    <section class="social-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Follow Along</span>
+                <h2 class="section-title">Find Me Online</h2>
+            </div>
+            <div class="social-grid">
+                <a href="#" class="social-card reveal" style="--sc:#E1306C">
+                    <span class="sc-icon">📸</span>
+                    <span class="sc-name">Instagram</span>
+                    <span class="sc-handle">@emilycarter</span>
+                    <span class="sc-arrow">↗</span>
+                </a>
+                <a href="#" class="social-card reveal" style="--sc:#0057FF">
+                    <span class="sc-icon">🎨</span>
+                    <span class="sc-name">Behance</span>
+                    <span class="sc-handle">behance.net/emilycarter</span>
+                    <span class="sc-arrow">↗</span>
+                </a>
+                <a href="#" class="social-card reveal" style="--sc:#EA4C89">
+                    <span class="sc-icon">🏀</span>
+                    <span class="sc-name">Dribbble</span>
+                    <span class="sc-handle">dribbble.com/emilycarter</span>
+                    <span class="sc-arrow">↗</span>
+                </a>
+                <a href="#" class="social-card reveal" style="--sc:#0A66C2">
+                    <span class="sc-icon">💼</span>
+                    <span class="sc-name">LinkedIn</span>
+                    <span class="sc-handle">linkedin.com/in/emilycarter</span>
+                    <span class="sc-arrow">↗</span>
+                </a>
+                <a href="#" class="social-card reveal" style="--sc:#FF0000">
+                    <span class="sc-icon">▶</span>
+                    <span class="sc-name">YouTube</span>
+                    <span class="sc-handle">@emilycarterdesign</span>
+                    <span class="sc-arrow">↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT CTA ===== -->
+    <section class="contact-cta" id="contact">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-content reveal">
+                <span class="section-label light">Let's Collaborate</span>
+                <h2>Let's Build Something<br><span class="grad-text">Amazing Together</span></h2>
+                <p>Whether you have a brief ready or just a spark of an idea, I'd love to hear from you.</p>
+                <div class="cta-actions">
+                    <a href="mailto:hello@emilycarter.com" class="btn btn-primary btn-large">Start a Project ✦</a>
+                    <a href="mailto:hello@emilycarter.com" class="btn btn-ghost btn-large">hello@emilycarter.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-logo">EC.</div>
+                <p class="footer-copy">© 2026 Emily Carter. All rights reserved.</p>
+                <div class="footer-nav">
+                    <a href="#work">Work</a>
+                    <a href="#services">Services</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-top" id="backTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

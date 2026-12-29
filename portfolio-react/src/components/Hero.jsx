@@ -73,7 +73,7 @@ export default function Hero() {
             </a>
           </div>
           <div className="hero-stats">
-            <div className="stat"><strong>5+</strong><span>Years Exp.</span></div>
+            <div className="stat"><strong>3+</strong><span>Years Exp.</span></div>
             <div className="stat-divider" />
             <div className="stat"><strong>30+</strong><span>Projects</span></div>
             <div className="stat-divider" />

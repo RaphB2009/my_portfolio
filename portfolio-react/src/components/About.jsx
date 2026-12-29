@@ -16,7 +16,7 @@ export default function About() {
               alt="Raphael Bamijuwa-Ejuetueyin"
             />
             <div className="about-exp-badge">
-              <strong>5+</strong>
+              <strong>3+</strong>
               <span>Years of Experience</span>
             </div>
           </div>
@@ -24,7 +24,7 @@ export default function About() {
           <div className="about-content reveal">
             <h3>I craft clean, efficient &amp; scalable digital solutions</h3>
             <p>
-              I am a passionate software engineer with over 5 years of experience developing
+              I am a passionate software engineer with over 3 years of experience developing
               web and mobile applications. I enjoy solving complex problems and building
               products that improve people's lives.
             </p>

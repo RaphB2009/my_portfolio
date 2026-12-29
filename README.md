@@ -38,7 +38,7 @@ The site is built as a single-page application using **React 18** and **Vite 6**
 
 ```text
 my_portfolio/
-├── about.md
+├── README.md
 └── portfolio-react/
     ├── index.html
     ├── package.json

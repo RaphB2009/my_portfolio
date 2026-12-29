@@ -4,7 +4,7 @@ import useReveal from './useReveal'
 
 const EMAILJS_SERVICE_ID  = 'service_blaxud8'
 const EMAILJS_TEMPLATE_ID = 'template_xrxl67j'
-const EMAILJS_PUBLIC_KEY  = '4u9ccVDJsNUL-U5K'
+const EMAILJS_PUBLIC_KEY  = '4_u9ccVDJsNUL-U5K'
 
 const contactLinks = [
   { icon: '📧', label: 'Email',    value: 'raphaelagbanjuoritse@gmail.com',                    href: 'mailto:raphaelagbanjuoritse@gmail.com' },
@@ -42,10 +42,11 @@ export default function Contact() {
       setSuccess('✅ Message sent! I\'ll get back to you soon.')
       setForm({ name: '', email: '', subject: '', message: '' })
       setTimeout(() => setSuccess(''), 4000)
-    }).catch(() => {
+    }).catch((err) => {
+      console.error('EmailJS error:', err)
       setSending(false)
-      setSuccess('❌ Something went wrong. Please try again.')
-      setTimeout(() => setSuccess(''), 4000)
+      setSuccess(`❌ ${err?.text || 'Something went wrong. Please try again.'}`)
+      setTimeout(() => setSuccess(''), 6000)
     })
   }
 

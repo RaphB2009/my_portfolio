@@ -26,7 +26,7 @@ const projectData = [
     tags:  ['HTML', 'CSS', 'JavaScript'],
     img:   cltvreImg,
     github: 'https://github.com/RaphB2009/CLTVRE',
-    demo:   '/demos/cltvre/index.html',
+    demo:   `${import.meta.env.BASE_URL}demos/cltvre/index.html`,
   },
   {
     id: 2, cat: 'web',
@@ -36,7 +36,7 @@ const projectData = [
     tags:  ['HTML', 'CSS', 'JavaScript'],
     img:   maisonImg,
     github: 'https://github.com/RaphB2009/maison',
-    demo:   '/demos/maison/index.html',
+    demo:   `${import.meta.env.BASE_URL}demos/maison/index.html`,
   },
   {
     id: 3, cat: 'web',
@@ -46,7 +46,7 @@ const projectData = [
     tags:  ['HTML', 'CSS', 'JavaScript'],
     img:   fineDiningImg,
     github: 'https://github.com/RaphB2009/fine-dining-restaurant',
-    demo:   '/demos/fine-dining-restaurant/index.html',
+    demo:   `${import.meta.env.BASE_URL}demos/fine-dining-restaurant/index.html`,
   },
   {
     id: 4, cat: 'web',
@@ -56,7 +56,7 @@ const projectData = [
     tags:  ['HTML', 'CSS', 'JavaScript'],
     img:   fastBiteImg,
     github: 'https://github.com/RaphB2009/fast_bite',
-    demo:   '/demos/fast-bite/index.html',
+    demo:   `${import.meta.env.BASE_URL}demos/fast-bite/index.html`,
   },
   {
     id: 5, cat: 'web',
@@ -66,7 +66,7 @@ const projectData = [
     tags:  ['HTML', 'CSS', 'JavaScript'],
     img:   emilyImg,
     github: 'https://github.com/RaphB2009/emily-s_profile',
-    demo:   '/demos/emily-carter/index.html',
+    demo:   `${import.meta.env.BASE_URL}demos/emily-carter/index.html`,
   },
 ]
 
